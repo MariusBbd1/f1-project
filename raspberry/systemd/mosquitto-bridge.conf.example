@@ -1,0 +1,5 @@
+# À copier dans /etc/mosquitto/conf.d/ après avoir renseigné le serveur distant
+connection f1-distant
+address broker.example.org:1883
+topic f1/# out 1
+cleansession false

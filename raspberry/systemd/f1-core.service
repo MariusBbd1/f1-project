@@ -1,0 +1,12 @@
+[Unit]
+Description=Jeu F1 Reaction Challenge
+After=network.target mosquitto.service
+
+[Service]
+User=pi
+WorkingDirectory=/home/pi/f1-project/raspberry
+ExecStart=/home/pi/f1-project/raspberry/.venv/bin/python f1_core.py --db /home/pi/f1-project/raspberry/f1.db
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
